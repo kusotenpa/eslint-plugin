@@ -28,7 +28,7 @@
     "typescript-eslint": "8.15.0"
   },
   "devDependencies": {
-    "@tsconfig/create-react-app": "2.0.5",
+    "@tsconfig/create-react-app": "2.0.12",
     "@tsconfig/recommended": "1.0.8",
     "@types/eslint": "9.6.1",
     "@types/react": "18.3.12",

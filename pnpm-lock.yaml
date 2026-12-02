@@ -49,8 +49,8 @@ importers:
         version: 8.15.0(eslint@9.26.0)(typescript@5.7.2)
     devDependencies:
       '@tsconfig/create-react-app':
-        specifier: 2.0.5
-        version: 2.0.5
+        specifier: 2.0.12
+        version: 2.0.12
       '@tsconfig/recommended':
         specifier: 1.0.8
         version: 1.0.8
@@ -171,8 +171,8 @@ packages:
     peerDependencies:
       eslint: '>=8.40.0'
 
-  '@tsconfig/create-react-app@2.0.5':
-    resolution: {integrity: sha512-NiXzSMJabQtVTPwFmBWX+eyee2dfhRSnQ6NNbtCZfXemGxOq+N0+RMPVYu+sz6riUZANHTnvvHoS1k87ksyDXg==}
+  '@tsconfig/create-react-app@2.0.12':
+    resolution: {integrity: sha512-MXHiZGDVX+izsD/UjrW8Y0yUj5EWqHSYzgBeWJzFeY6V8aRUirJ92HZIipmVxadksID7TVcGswmfqvsL7oN4tA==}
 
   '@tsconfig/recommended@1.0.8':
     resolution: {integrity: sha512-TotjFaaXveVUdsrXCdalyF6E5RyG6+7hHHQVZonQtdlk1rJZ1myDIvPUUKPhoYv+JAzThb2lQJh9+9ZfF46hsA==}
@@ -671,6 +671,7 @@ packages:
   eslint@9.26.0:
     resolution: {integrity: sha512-Hx0MOjPh6uK9oq9nVsATZKE/Wlbai7KFjfCuw9UHaguDW3x+HF0O5nIi3ud39TWgrTjTO5nHxmL3R1eANinWHQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    deprecated: This version is no longer supported. Please see https://eslint.org/version-support for other options.
     hasBin: true
     peerDependencies:
       jiti: '*'
@@ -1645,7 +1646,7 @@ snapshots:
       - supports-color
       - typescript
 
-  '@tsconfig/create-react-app@2.0.5': {}
+  '@tsconfig/create-react-app@2.0.12': {}
 
   '@tsconfig/recommended@1.0.8': {}
 
